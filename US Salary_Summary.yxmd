@@ -1,0 +1,1047 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="66" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>US Emp Sal Sample2.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="234" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Native-country</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2025-11-30 13:31:29</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>?</Operand>
+              <StartDate>2025-11-30 13:31:29</StartDate>
+              <EndDate>2025-11-30 13:31:29</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Native-country] = "?"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="294" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\shash\AppData\Local\Temp\Alteryx\Engine_15972_24251ef7cd6c476285ed88bddefa763a_\Engine_15972_fbb72db0edde4833b4684db122f1760c~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="342" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\shash\AppData\Local\Temp\Alteryx\Engine_15972_24251ef7cd6c476285ed88bddefa763a_\Engine_15972_772dd039601c4b2dac418ab63a08cc2b~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="366" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\1. Error_Region_Emps.xlsx ||| NULLs</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>1. Error_Region_Emps.xlsx 
+Query= NULLs</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="546" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Gender" action="GroupBy" rename="Gender" />
+            <SummarizeField field="Age" action="Count" rename="No_of_Emps" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Gender" size="255" source="Summarize: GroupBy - Gender" type="V_String" />
+            <Field name="No_of_Emps" source="Summarize: Count - Gender" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="546" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Marital-status" action="GroupBy" rename="Marital-status" />
+            <SummarizeField field="Age" action="Count" rename="Count" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Marital-status" size="255" source="Summarize: GroupBy - Marital-status" type="V_String" />
+            <Field name="Count" source="Summarize: Count - Marital-status" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BlockUntilDone.BlockUntilDone">
+        <Position x="438" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Output2">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Output3">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBlockUntilDone" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="546" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Occupation" action="GroupBy" rename="Occupation" />
+            <SummarizeField field="Age" action="Count" rename="Count" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Occupation" size="255" source="Summarize: GroupBy - Occupation" type="V_String" />
+            <Field name="Count" source="Summarize: Count - Occupation" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="630" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Summary.xlsx ||| Gender_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Summary.xlsx 
+Query= Gender_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="630" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Summary.xlsx ||| Marital_Status_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Summary.xlsx 
+Query= Marital_Status_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="630" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Summary.xlsx ||| Occupation_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Summary.xlsx 
+Query= Occupation_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.FileBrowse.FileBrowse">
+        <Position x="54" y="30" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>File Browse (21)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="60" y="138" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="378" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Gender" action="GroupBy" rename="Gender" />
+            <SummarizeField field="Age" action="Count" rename="No_of_Emps" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Gender" size="255" source="Summarize: GroupBy - Gender" type="V_String" />
+            <Field name="No_of_Emps" source="Summarize: Count - Gender" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="378" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Marital-status" action="GroupBy" rename="Marital-status" />
+            <SummarizeField field="Age" action="Count" rename="Count" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Marital-status" size="255" source="Summarize: GroupBy - Marital-status" type="V_String" />
+            <Field name="Count" source="Summarize: Count - Marital-status" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BlockUntilDone.BlockUntilDone">
+        <Position x="270" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Output2">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Output3">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBlockUntilDone" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="378" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Occupation" action="GroupBy" rename="Occupation" />
+            <SummarizeField field="Age" action="Count" rename="Count" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Occupation" size="255" source="Summarize: GroupBy - Occupation" type="V_String" />
+            <Field name="Count" source="Summarize: Count - Occupation" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="462" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Occupation_Summary.xlsx ||| Gender_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Occupation_Summary.xlsx 
+Query= Gender_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="462" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Occupation_Summary.xlsx ||| Marital_Status_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Occupation_Summary.xlsx 
+Query= Marital_Status_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="462" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\4. Output\2. Occupation_Summary.xlsx ||| Occupation_Summary</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Overwrite</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2. Occupation_Summary.xlsx 
+Query= Occupation_Summary</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="186" y="462" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Workclass] = "Private"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Workclass] = "Private"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Age" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Workclass" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Fnlwgt" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Education" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Education-num" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Marital-status" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Occupation" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Relationship" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Race" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Gender" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Capital-gain" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Capital-loss" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Hours-per-week" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Native-country" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Income_category" size="255" source="File: I:\Alteryx - Data processing، Data Manipulation and Analytics\Practise\3. Input\US Emp Sal Sample2.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="31">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.DropDownListBox.ListBox">
+        <Position x="186" y="294" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>List Box (31)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="186" y="366" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="32" Connection="Action" />
+      <Destination ToolID="30" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="True" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="False" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="True" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="False" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output2" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output3" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="21" Connection="Question" />
+      <Destination ToolID="22" Connection="Question" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="22" Connection="Action" />
+      <Destination ToolID="1" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output2" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output3" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="31" Connection="Question" />
+      <Destination ToolID="32" Connection="Question" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>File Browse (21)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>List Box (31)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>US Salary_Summary</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="4454ccc5-c963-4d3a-82ca-01eaa77116e4" />
+      <Telemetry>
+        <PreviousWorkflowId value="e95fc8db-bc81-4344-b889-d96e2e879799" />
+        <OriginWorkflowId value="a991bde5-1b5d-455b-881e-2f38a5f9cd81" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateInput</Type>
+              <Description />
+              <ToolId value="22" />
+              <Variable />
+              <InputTool value="-1" />
+              <Required value="True" />
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="32" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="False" />
+              <Destination>30/Mode</Destination>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (15)</Name>
+          <ToolId value="15" />
+          <Questions>
+            <Question>
+              <Type>FileBrowse</Type>
+              <Description>choose file</Description>
+              <Name>File Browse (21)</Name>
+              <ToolId value="21" />
+              <SaveAs value="False" />
+              <Mode>DW2</Mode>
+              <DW2_SpatialOnly value="False" />
+              <DW2_FieldMap value="False" />
+              <InputToolId value="-1" />
+            </Question>
+            <Question>
+              <Type>ListBox</Type>
+              <Description>output data</Description>
+              <Name>List Box (31)</Name>
+              <ToolId value="31" />
+              <Multiple value="True" />
+              <Multiple_Custom value="True" />
+              <Multiple_Start>"</Multiple_Start>
+              <Multiple_Separator>","</Multiple_Separator>
+              <Multiple_End>"</Multiple_End>
+              <Multiple_Default value="True" />
+              <Mode>Manual</Mode>
+              <Manual_Values><![CDATA[State-gov
+Local-gov
+Self-emp-inc
+Federal-gov
+Self-emp-not-inc
+Private
+Without-pay
+]]></Manual_Values>
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Wizard</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="4" Selected="False" />
+        <Tool ToolId="5" Selected="False" />
+        <Tool ToolId="6" Selected="True" />
+        <Tool ToolId="12" Selected="True" />
+        <Tool ToolId="13" Selected="True" />
+        <Tool ToolId="14" Selected="True" />
+        <Tool ToolId="27" Selected="True" />
+        <Tool ToolId="28" Selected="True" />
+        <Tool ToolId="29" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
